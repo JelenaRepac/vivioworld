@@ -369,3 +369,4 @@ Važi i dalje:
 - 2026-12-01: Stranica sa lozinkom (`layout/password.liquid`) prerađena u Vivio stilu: crveno-koral gradijent, beli logo, samo polje „Lozinka“ i dugme „Uđi →“, ispod „Enjoy feeling good“. Bez newslettera i futera. Poruka o grešci na srpskom.
 - 2026-12-01: Smajliji izbačeni iz trake „Ukusno. Bez šećera.“ i iz korpe; umesto njih linijske ikonice iz istog seta kao na stranici proizvoda (kamion = dostava, sat = 2–3 dana, precrtana kockica = bez šećera). Isti kamion u traci za besplatnu dostavu u korpi. ⚠️ Otvoreno: tekst „Besplatna dostava od 990 RSD“ i prag u korpi (990) vs. dogovor „besplatna dostava uz 6 kesica“.
 - 2026-12-01: Hero na telefonu produžen (min. visina 680 px, CSS u `footer-tasty-sugar-free.liquid`, blok za početnu) da se obe kesice vide cele ispod dugmeta „Izaberi ukus →“.
+- 2026-12-04: Ceo Vivio radni prostor prebačen u sopstveni privatni repozitorijum **JelenaRepac/vivioworld** (grana `main`). Odsad se sve čuva tu, a ne u n8n klonu.
