@@ -66,7 +66,7 @@
 | Prva porudžbina | **2.000 kom × 86 = 172.000 RSD** (= početna zaliha) | ✅ |
 
 ⚠️ **Neusklađeno na materijalima:**
-- Mockup pakovanja (pitch) kaže „**B12 i C**“, a deck/odluka „**B i C**“ → uskladiti kad stigne vitaminski premiks.
+- Mockup pakovanja (pitch) kaže „**B12 i C**“, a deck/odluka „**B i C**“ → uskladiti kad stigne vitaminski premiks. ✅ *15.12.2026: odluka — **„Izvor vitamina B3 i C“** (sajt usklađen).*
 - **Sajt i fotografije i dalje prikazuju placeholder sa kolagenom** → zameniti.
 - Content pack (kolagen, biotin, 60 gumica, peach mango) i TikTok playbook (cink) su **zastareli** po sastavu.
 
@@ -251,7 +251,7 @@ Važi i dalje:
 | 1 | **Greška u kucanju na Berry kesici: „bez šéćera“** (akcenat na „e“) — vidi se i u pitchu | „bez šećera“ |
 | 2 | Pojas SUGAR FREE · WITH VITAMINS · FULL TASTE **iznad zipa** | Brief: iznad zipa čisto |
 | 3 | Ikonica uz **WITH VITAMINS** je **precrtan krug (Ø)** — ista kao uz SUGAR FREE, čita se kao „bez vitamina“ | druga ikonica ili pečati B / C u zoni pečata |
-| 4 | „sa vitaminima **B12** i C“ | odluka je **B i C** — sačekati premiks pa uskladiti |
+| 4 | „sa vitaminima **B12** i C“ | odluka je **B i C** — sačekati premiks pa uskladiti | ✅ 15.12.2026: B3 i C; tekst „Izvor vitamina B3 i C“
 | 5 | Naziv ukusa je samo „breskva“ / „malina i kupina“ | Brief: **Peach / Berry Mix** krupno + srpski opis sitnije |
 | 6 | Nema bold **SUGAR FREE** na frontu (samo mali tekst iznad zipa), nema „0% šećer / 100% ukus“ | po hijerarhiji iz briefa |
 | 7 | Nema zone za pečate | fiksni pojas, 2 verzije |
@@ -291,7 +291,7 @@ Važi i dalje:
 
 **🟠 Neusklađenosti za ispravku**
 7. Shopify 299 → 225 RSD; preračunati pakete.
-8. B12 vs B na pakovanju.
+8. B12 vs B na pakovanju. ✅ rešeno: B3 i C (15.12.2026)
 8a. **Greška „bez šéćera“ na Berry kesici** + ostale razlike mockupa i briefa (§11.4) — pre štampe i pre sledećeg slanja pitcha.
 8b. Ažurirati brief za dizajn: 50 g, bez cinka, naša porcija.
 9. Ukloniti kolagen placeholder sa sajta i fotografija.
@@ -370,3 +370,4 @@ Važi i dalje:
 - 2026-12-01: Smajliji izbačeni iz trake „Ukusno. Bez šećera.“ i iz korpe; umesto njih linijske ikonice iz istog seta kao na stranici proizvoda (kamion = dostava, sat = 2–3 dana, precrtana kockica = bez šećera). Isti kamion u traci za besplatnu dostavu u korpi. ⚠️ Otvoreno: tekst „Besplatna dostava od 990 RSD“ i prag u korpi (990) vs. dogovor „besplatna dostava uz 6 kesica“.
 - 2026-12-01: Hero na telefonu produžen (min. visina 680 px, CSS u `footer-tasty-sugar-free.liquid`, blok za početnu) da se obe kesice vide cele ispod dugmeta „Izaberi ukus →“.
 - 2026-12-04: Ceo Vivio radni prostor prebačen u sopstveni privatni repozitorijum **JelenaRepac/vivioworld** (grana `main`). Odsad se sve čuva tu, a ne u n8n klonu.
+- 2026-12-15: **Vitamini: B3 i C.** Na sajtu je svuda „sa vitaminima B12 i C“ zamenjeno sa „Izvor vitamina B3 i C“: hero na početnoj, opisi oba proizvoda, Priča o meni (oznaka „Ko sam“ i SEO opis), Česta pitanja, SEO naslov i opis početne. Oznake „Vitamin B12“ na karticama proizvoda i red u nutritivnoj tabeli su sada „Vitamin B3“. ⚠️ Na slikama kesica (mockup) i dalje piše „sa vitaminima B12 i C“ — menja se tek novim slikama pakovanja.
